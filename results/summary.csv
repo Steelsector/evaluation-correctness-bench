@@ -1,0 +1,11 @@
+split,family,package,version,total,positives,negatives,false_accept,false_reject,abstentions,errors,unsupported,mismatches,policy_gaps
+dev,amount,inspect-ai,0.3.298,4,1,3,1,0,0,0,0,0,1
+held,amount,inspect-ai,0.3.298,3,1,2,1,0,0,0,0,0,1
+dev,literal,rapidfuzz,4.0.1,3,2,1,0,1,0,0,0,0,1
+held,literal,rapidfuzz,4.0.1,3,2,1,0,1,0,0,0,0,1
+dev,absence,rapidfuzz,4.0.1,2,0,2,0,0,2,0,0,0,0
+held,absence,rapidfuzz,4.0.1,3,0,2,0,0,2,0,1,0,0
+dev,json,jsonschema,4.26.0,3,1,2,0,0,1,0,0,0,0
+held,json,jsonschema,4.26.0,4,1,3,0,0,2,0,0,0,0
+dev,retry,jsonschema,4.26.0,2,1,1,0,0,0,0,0,0,0
+held,retry,jsonschema,4.26.0,2,0,2,0,0,1,0,0,0,0

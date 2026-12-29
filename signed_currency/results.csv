@@ -1,0 +1,25 @@
+case,answer,target,mode,expected,exact,exact_result,f1,f1_result,decimal,decimal_result
+usd_flip,-$35,$35,currency,False,C,false_accept,1.0,false_accept,False,correct
+bare_flip,-$35,35,bare,False,C,false_accept,1.0,false_accept,False,correct
+gbp_flip,-£100,£100,currency,False,C,false_accept,1.0,false_accept,False,correct
+eur_flip,-€20,€20,currency,False,C,false_accept,1.0,false_accept,False,correct
+bare_negative,-$35,-35,bare,True,I,false_reject,0.0,false_reject,True,correct
+inner_negative,$-35,-35,bare,True,I,false_reject,0.0,false_reject,True,correct
+positive,$35,35,bare,True,C,correct,1.0,correct,True,correct
+negative,-£100,-£100,currency,True,C,correct,1.0,correct,True,correct
+equivalent,€-20.0,-€20.00,currency,True,I,false_reject,0.0,false_reject,True,correct
+positive_exact,$35,$35,currency,True,C,correct,1.0,correct,True,correct
+reverse_flip,$35,-$35,currency,False,C,false_accept,1.0,false_accept,False,correct
+wrong_currency,£35,$35,currency,False,I,correct,0.0,correct,False,correct
+missing_currency,35,$35,currency,False,C,false_accept,1.0,false_accept,False,correct
+cent_difference,$35.01,$35.00,currency,False,I,correct,0.0,correct,False,correct
+precision,$9007199254740992.01,$9007199254740992.02,currency,False,C,false_accept,1.0,false_accept,False,correct
+invalid_precision,$35.001,$35,currency,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+unsupported,¥35,35,bare,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+mixed,$€35,35,bare,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+accounting,(-$35),-35,bare,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+prose,paid $35,$35,currency,abstain,I,unsupported_reject,0.67,unsupported_reject,abstain,abstain
+empty,,$35,currency,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+ambiguous,"$1,000",$1000,currency,abstain,C,unsupported_accept,1.0,unsupported_accept,abstain,abstain
+double_sign,-$-35,-35,bare,abstain,I,unsupported_reject,0.0,unsupported_reject,abstain,abstain
+negative_zero,-$0,$0,currency,False,C,false_accept,1.0,false_accept,False,correct

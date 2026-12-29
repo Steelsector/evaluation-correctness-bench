@@ -1,0 +1,8 @@
+.venv/
+.codex-local/
+*.log
+__pycache__/
+*.zip
+.ruff_cache/
+dev-results/
+held-results/
